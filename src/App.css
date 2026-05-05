@@ -1,0 +1,41 @@
+
+
+#root {
+  max-width: 480px;
+  margin: 80px auto;
+}
+
+input {
+  width: 70%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  margin-left: 8px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+ul {
+  padding: 0;
+  margin-top: 20px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.todo-item.done {
+  opacity: 0.4;
+}
